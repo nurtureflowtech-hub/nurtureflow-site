@@ -1,0 +1,17 @@
+# Exclude repository metadata and deployment tooling
+.git
+.git/**
+.github
+.github/**
+.wrangler
+.wrangler/**
+node_modules
+node_modules/**
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+.DS_Store
+**/.DS_Store
+.env*
+*.zip
